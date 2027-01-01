@@ -1,6 +1,6 @@
 I'm a product engineer in NYC, building a voice agent that helps you focus.
 
-Before that, I founded [Gathers](https://gathers.social), a startup that curated IRL social experiences.
+Before that, I founded Gathers, a startup that curated IRL social experiences.
 
 Earlier, I architected open payment infrastructure.
 
